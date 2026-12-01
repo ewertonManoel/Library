@@ -63,6 +63,7 @@ Personal collection of clean, concise, and contest-ready C++ implementations and
 ### Data Structures & Techniques (`Extra/`)
 - [Coordinate Compression](./Extra/compression.cpp)
 - [Fenwick Tree (0-indexed BIT)](./Extra/fenwick_tree.cpp)
+- [Gray Code](./Extra/gray_code.cpp)
 - [Interactive Template](./Extra/interactive.cpp)
 - [Monotonic Stack](./Extra/monotonic_stack.cpp)
 - [Segment Tree](./Extra/segment_tree.cpp)
