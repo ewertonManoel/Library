@@ -1,10 +1,6 @@
-bool on_line(pt a, pt b, pt p) {
-    return a.cross(b, p) == 0;
-}
+bool on_line(pt a, pt b, pt p) { return a.cross(b, p) == 0; }
 
-bool on_segment(pt a, pt b, pt p) {
-    return a.cross(b, p) == 0 && (a - p).dot(b - p) <= 0;
-}
+bool on_segment(pt a, pt b, pt p) { return a.cross(b, p) == 0 && (a - p).dot(b - p) <= 0; }
 
 bool seg_intersect(pt a, pt b, pt c, pt d) {
     int o1 = orientation(a, b, c), o2 = orientation(a, b, d);
