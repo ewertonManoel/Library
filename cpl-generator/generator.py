@@ -180,7 +180,9 @@ def draw_toc(pdf, toc_data, user_info, page_offset=0):
     
     pdf.set_font(pdf.code_font, '', 10)
     pdf.set_text_color(60, 60, 60)
-    name_inst = f"{user_info.get('name', '')} | {user_info.get('team', '')}"
+    name_val = user_info.get('name', '')
+    team_val = user_info.get('team', '')
+    name_inst = f"{name_val} | {team_val}" if team_val else name_val
     pdf.cell(0, 5, name_inst, align='C', new_x='LMARGIN', new_y='NEXT')
     
     pdf.set_font(pdf.code_font, '', 8)
@@ -303,8 +305,8 @@ if __name__ == '__main__':
     lib_data = scan_library_files()
     if lib_data:
         user_info = {
-            'name': 'YOUR NAME',
-            'team': 'YOUR TEAM',
+            'name': 'Ewerton Manoel',
+            'team': '',
             'icon_path': 'icon.png'
         }
         generate_pdf(lib_data, user_info)
