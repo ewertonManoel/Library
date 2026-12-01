@@ -21,7 +21,7 @@ struct pt {
 };
 
 int orientation(pt a, pt b, pt c) {
-    return sgn((b - a).cross(c - a));
+    return sgn(a.cross(b, c));
 }
 
 bool cw(pt a, pt b, pt c, bool include_collinear = false) {
