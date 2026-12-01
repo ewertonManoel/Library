@@ -1,6 +1,5 @@
 int sweep_line(vector<pair<ll, ll>>& segs) {
     vector<pair<ll, int>> events;
-    events.reserve(2 * segs.size());
 
     for (auto [l, r] : segs) {
         events.push_back({l, 1});
