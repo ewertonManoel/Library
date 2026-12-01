@@ -61,9 +61,10 @@ Shoelace com Prefix Sum (Area do subpoligono ciclico [l, r]):
   - Se l > r:  val = ps[n] - ps[l] + ps[r]
   2 * Area(l, r) = |val + (P_r x P_l)|
 
-Teorema de Pick (Poligono com vertices inteiros):
+Teorema de Pick (Poligono simples com vertices inteiros):
   Area = I + B / 2 - 1
-  (I = pontos inteiros estritamente dentro, B = pontos inteiros na borda)
+  - B (borda):    sum_{i=0}^{n-1} gcd(|dx_i|, |dy_i|)
+  - I (interior): (2 * Area - B + 2) / 2
 
 Soma dos angulos internos (n lados):
   (n - 2) * 180 graus
