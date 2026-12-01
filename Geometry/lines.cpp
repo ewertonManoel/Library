@@ -1,9 +1,9 @@
 bool on_line(pt a, pt b, pt p) {
-    return (b - a).cross(p - a) == 0;
+    return a.cross(b, p) == 0;
 }
 
 bool on_segment(pt a, pt b, pt p) {
-    return (b - a).cross(p - a) == 0 && (a - p).dot(b - p) <= 0;
+    return a.cross(b, p) == 0 && (a - p).dot(b - p) <= 0;
 }
 
 bool seg_intersect(pt a, pt b, pt c, pt d) {
@@ -18,7 +18,7 @@ bool seg_intersect(pt a, pt b, pt c, pt d) {
 
 double dist_point_line(pt a, pt b, pt p) {
     if (a == b) return (p - a).len();
-    return abs((b - a).cross(p - a)) / (b - a).len();
+    return abs(a.cross(b, p)) / (b - a).len();
 }
 
 double dist_point_seg(pt a, pt b, pt p) {
