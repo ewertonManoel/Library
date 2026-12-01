@@ -20,9 +20,7 @@ struct pt {
     bool operator!=(pt o) const { return tie(x, y) != tie(o.x, o.y); }
 };
 
-int orientation(pt a, pt b, pt c) {
-    return sgn(a.cross(b, c));
-}
+int orientation(pt a, pt b, pt c) { return sgn(a.cross(b, c)); }
 
 bool cw(pt a, pt b, pt c, bool include_collinear = false) {
     int o = orientation(a, b, c);
