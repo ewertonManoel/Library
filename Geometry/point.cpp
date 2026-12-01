@@ -10,14 +10,14 @@ struct pt {
 
     ll dot(pt o) const { return x * o.x + y * o.y; }
     ll cross(pt o) const { return x * o.y - y * o.x; }
-    ll cross(pt a, pt b) const { return (a - *this).cross(b - *this); }
+    ll cross(pt a, pt b) const { return (a.x - x) * (b.y - y) - (a.y - y) * (b.x - x); }
 
     ll dist2() const { return x * x + y * y; }
     double len() const { return hypot(x, y); }
 
     bool operator<(pt o) const { return tie(x, y) < tie(o.x, o.y); }
     bool operator==(pt o) const { return tie(x, y) == tie(o.x, o.y); }
-    bool operator!=(pt o) const { return !(*this == o); }
+    bool operator!=(pt o) const { return tie(x, y) != tie(o.x, o.y); }
 };
 
 int orientation(pt a, pt b, pt c) {
