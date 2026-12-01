@@ -16,14 +16,12 @@ bool seg_intersect(pt a, pt b, pt c, pt d) {
            (o4 == 0 && on_segment(c, d, b));
 }
 
-template<typename T>
-double dist_point_line(Point<T> a, Point<T> b, Point<T> p) {
+double dist_point_line(pt a, pt b, pt p) {
     if (a == b) return (p - a).len();
     return abs((b - a).cross(p - a)) / (b - a).len();
 }
 
-template<typename T>
-double dist_point_seg(Point<T> a, Point<T> b, Point<T> p) {
+double dist_point_seg(pt a, pt b, pt p) {
     if (a == b) return (p - a).len();
     if ((b - a).dot(p - a) <= 0) return (p - a).len();
     if ((a - b).dot(p - b) <= 0) return (p - b).len();
