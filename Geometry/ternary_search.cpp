@@ -1,4 +1,4 @@
-double ternary_search(double l, double r, auto f) {
+double ternary_search(double l, double r) {
     for (int it = 0; it < 100; it++) {
         double m1 = l + (r - l) / 3.0;
         double m2 = r - (r - l) / 3.0;
