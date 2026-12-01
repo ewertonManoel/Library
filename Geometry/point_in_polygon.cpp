@@ -12,18 +12,19 @@ bool in_convex_polygon(const vector<pt>& poly, pt p, bool strict = false) {
         return !strict && poly[0].cross(poly[1], p) == 0 && (poly[0] - p).dot(poly[1] - p) <= 0;
     }
 
-    pt v1 = poly[1] - poly[0], vn = poly[n - 1] - poly[0], vp = p - poly[0];
+    ll c1 = poly[0].cross(poly[1], p);
+    ll cn = poly[0].cross(poly[n - 1], p);
     if (strict) {
-        if (v1.cross(vp) <= 0 || vn.cross(vp) >= 0) return false;
+        if (c1 <= 0 || cn >= 0) return false;
     }
     else {
-        if (v1.cross(vp) < 0 || vn.cross(vp) > 0) return false;
+        if (c1 < 0 || cn > 0) return false;
     }
 
     int l = 1, r = n - 1;
     while (r - l > 1) {
         int mid = l + (r - l) / 2;
-        if ((poly[mid] - poly[0]).cross(vp) >= 0) l = mid;
+        if (poly[0].cross(poly[mid], p) >= 0) l = mid;
         else r = mid;
     }
 
