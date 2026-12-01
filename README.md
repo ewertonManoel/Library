@@ -19,6 +19,17 @@ Personal collection of clean, concise, and contest-ready C++ implementations and
 - [Subset Sum](./DP/subset_sum.cpp)
 - [Traveling Salesman Problem (TSP)](./DP/tsp.cpp)
 
+### Geometry (`Geometry/`)
+- [Convex Hull (Monotone Chain)](./Geometry/convex_hull.cpp)
+- [Lines & Segments](./Geometry/lines.cpp)
+- [Point & Vector Primitives](./Geometry/point.cpp)
+- [Point in Polygon (Triangle & Convex O(log n))](./Geometry/point_in_polygon.cpp)
+- [Polygons & Shoelace Prefix Sum](./Geometry/polygon.cpp)
+- [Radial Sweep (Polar Sort)](./Geometry/radial_sweep.cpp)
+- [Sweep Line](./Geometry/sweep_line.cpp)
+- [Ternary Search](./Geometry/ternary_search.cpp)
+- [Geometry Reference Sheet](./Geometry/geometry_info.txt)
+
 ### Graphs (`Graphs/`)
 - [Bellman-Ford](./Graphs/bellman_ford.cpp)
 - [Multi-Source BFS](./Graphs/bfs_multisource.cpp)
