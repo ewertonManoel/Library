@@ -79,10 +79,13 @@ Ponto em Poligono Convexo (CCW):
   - O(n):     soma das areas dos triangulos com cada aresta == area total
   - O(log n): busca binaria no setor angular a partir de P_0
 
+Ponto em Poligono Concavo (Ray Casting):
+  - O(n):     semirreta horizontal para +inf contando cruzamentos impares
+  - Funciona para qualquer poligono simples (CW ou CCW)
+
 Sweep Radial (Polar Sort sem atan2):
   - Divide plano em 2 metades: [0, 180) -> 0 e [180, 360) -> 1
   - Ordena por half(p) e desempata com p x q > 0 (totalmente inteiro)
 
 Busca Ternaria (Funcoes Unimodais):
   - Continua: ~100 iteracoes dividindo [l, r] em tercos (m1, m2)
-  - Discreta: compara f(mid) com f(mid + 1) em O(log(R - L))

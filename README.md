@@ -23,7 +23,7 @@ Personal collection of clean, concise, and contest-ready C++ implementations and
 - [Convex Hull (Monotone Chain)](./Geometry/convex_hull.cpp)
 - [Lines & Segments](./Geometry/lines.cpp)
 - [Point & Vector Primitives](./Geometry/point.cpp)
-- [Point in Polygon (Triangle & Convex O(log n))](./Geometry/point_in_polygon.cpp)
+- [Point in Polygon (Triangle, Convex & Concave)](./Geometry/point_in_polygon.cpp)
 - [Polygons & Shoelace Prefix Sum](./Geometry/polygon.cpp)
 - [Radial Sweep (Polar Sort)](./Geometry/radial_sweep.cpp)
 - [Sweep Line](./Geometry/sweep_line.cpp)

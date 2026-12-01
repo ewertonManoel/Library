@@ -31,3 +31,20 @@ bool in_convex_polygon(const vector<pt>& poly, pt p, bool strict = false) {
     ll c = (poly[l + 1] - poly[l]).cross(p - poly[l]);
     return strict ? c > 0 : c >= 0;
 }
+
+bool in_concave_polygon(const vector<pt>& poly, pt p, bool strict = false) {
+    int n = poly.size();
+    if (n == 0) return false;
+    if (n == 1) return !strict && poly[0] == p;
+
+    bool inside = false;
+    for (int i = 0; i < n; i++) {
+        pt a = poly[i], b = poly[(i + 1) % n];
+        if (on_segment(a, b, p)) return !strict;
+        if (a.y > b.y) swap(a, b);
+        if (a.y <= p.y && p.y < b.y && (b - a).cross(p - a) > 0) {
+            inside = !inside;
+        }
+    }
+    return inside;
+}

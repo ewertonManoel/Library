@@ -7,12 +7,3 @@ double ternary_search(double l, double r, auto f) {
     }
     return f((l + r) / 2.0);
 }
-
-ll ternary_search_int(ll l, ll r, auto f) {
-    while (l < r) {
-        ll mid = l + (r - l) / 2;
-        if (f(mid) <= f(mid + 1)) r = mid;
-        else l = mid + 1;
-    }
-    return f(l);
-}
